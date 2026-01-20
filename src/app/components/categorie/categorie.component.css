@@ -1,0 +1,55 @@
+/* 1. Ziyen el Container */
+.container {
+  background-color: #ffffff;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1); /* Dhall sghir bech tji tal3a */
+  margin-top: 50px !important;
+}
+
+/* 2. Style mta3 el Cinwen (H2) */
+h2 {
+  color: #2c3e50;
+  font-weight: 700;
+  border-left: 5px solid #007bff; /* Khat sghir azraq 3la jnab */
+  padding-left: 15px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+/* 3. Style mta3 el Tableau */
+.table {
+  border-radius: 8px;
+  overflow: hidden; /* Bech el les coins yabdaw rounded */
+  border: none;
+}
+
+.table thead th {
+  background-color: #34495e !important;
+  color: #ffffff;
+  border: none;
+  padding: 15px;
+  font-size: 0.9rem;
+}
+
+.table tbody td {
+  vertical-align: middle;
+  padding: 12px 15px;
+  color: #555;
+  border-bottom: 1px solid #eee;
+}
+
+/* 4. Effet Hover (ki t'ta3di el souris) */
+.table-hover tbody tr:hover {
+  background-color: #f8f9fa !important;
+  transform: scale(1.01); /* Tekber chwaya sghira */
+  transition: all 0.2s ease-in-out;
+  cursor: pointer;
+}
+
+/* 5. Style mta3 el ID (ykoun maktoub b'tariqa awda7) */
+td:first-child {
+  font-weight: bold;
+  color: #007bff;
+  width: 80px;
+}
